@@ -2,8 +2,8 @@ from telethon import TelegramClient, events
 from datetime import datetime, timedelta
 import asyncio  # ✅ добавь это
 
-api_id = 37602574
-api_hash = "83fc0363cb986a2655678aa8bf8820d1"
+api_id = 35907691
+api_hash = "0d8476376dd68a7432b84d38c22cd2b1"
 
 last_replied = {}
 
